@@ -1,0 +1,334 @@
+<!-- ============================= -->
+<!-- ULTRA PROFESSIONAL SIDEBAR -->
+<!-- ============================= -->
+
+<!-- MOBILE TOPBAR -->
+<header class="md:hidden fixed top-0 left-0 right-0 z-50 h-16 glass-panel border-b border-white/5 flex items-center justify-between px-4">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-primary to-brand-accent flex items-center justify-center shadow-lg shadow-indigo-500/30">
+            <i class="fa-solid fa-code text-white"></i>
+        </div>
+
+        <a href="{% url 'home' %}" class="font-black text-lg tracking-wide text-white">
+            OKUTAN<span class="text-brand-primary">TECH</span>
+        </a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobileMenuBtn"
+        class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-white">
+
+        <i class="fa-solid fa-bars text-lg"></i>
+
+    </button>
+
+</header>
+
+<!-- MOBILE OVERLAY -->
+<div id="sidebarOverlay"
+    class="fixed inset-0 bg-black/70 backdrop-blur-sm z-40 hidden md:hidden transition-all duration-300">
+</div>
+
+<!-- SIDEBAR -->
+<aside id="sidebar"
+    class="fixed md:relative top-0 left-0 h-screen w-[300px] md:w-72 flex-shrink-0 z-50 md:z-20
+    glass-panel border-r border-white/5 flex flex-col
+    transform -translate-x-full md:translate-x-0
+    transition-transform duration-300 ease-in-out overflow-hidden">
+
+    <!-- BACKGROUND -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+
+        <div class="absolute top-[-120px] left-[-80px] w-72 h-72 bg-brand-primary/10 rounded-full blur-3xl"></div>
+
+        <div class="absolute bottom-[-100px] right-[-80px] w-72 h-72 bg-cyan-400/10 rounded-full blur-3xl"></div>
+
+    </div>
+
+    <!-- LOGO -->
+    <div class="relative h-20 flex items-center justify-between px-6 border-b border-white/5">
+
+        <a href="{% url 'home' %}" class="flex items-center gap-3">
+
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-primary to-brand-accent flex items-center justify-center shadow-xl shadow-indigo-500/30">
+                <i class="fa-solid fa-code text-white text-lg"></i>
+            </div>
+
+            <div>
+                <h1 class="font-black text-xl tracking-wide text-white">
+                    OKUTAN<span class="text-brand-primary">TECH</span>
+                </h1>
+
+                <p class="text-[10px] uppercase tracking-[0.25em] text-slate-500">
+                    Client Panel
+                </p>
+            </div>
+
+        </a>
+
+        <!-- Close Mobile -->
+        <button id="closeSidebar"
+            class="md:hidden w-10 h-10 rounded-xl bg-white/5 border border-white/10 text-slate-400 hover:text-white transition">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+    <!-- USER CARD -->
+    <div class="relative p-5 border-b border-white/5">
+
+        <div
+            class="rounded-3xl bg-gradient-to-br from-slate-900/80 to-slate-950/60 border border-white/5 p-5 shadow-2xl">
+
+            <div class="flex items-center gap-4">
+
+                <div class="relative">
+
+                    <img src="https://placehold.co/80x80/4f46e5/ffffff?text=U"
+                        class="w-16 h-16 rounded-2xl object-cover border-2 border-brand-primary shadow-lg">
+
+                    <span
+                        class="absolute bottom-0 right-0 w-4 h-4 bg-emerald-400 border-2 border-slate-900 rounded-full"></span>
+
+                </div>
+
+                <div class="flex-1 min-w-0">
+
+                    <h3 class="font-bold text-white truncate">
+                        Kullanıcı
+                    </h3>
+
+                    <p class="text-sm text-slate-400 truncate">
+                        Pro Üye
+                    </p>
+
+                    <div class="flex items-center gap-2 mt-2">
+
+                        <span
+                            class="px-2 py-1 rounded-lg bg-brand-primary/20 text-brand-accent text-[10px] font-semibold uppercase tracking-wider">
+                            Premium
+                        </span>
+
+                        <span
+                            class="px-2 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-[10px] font-semibold uppercase tracking-wider">
+                            Aktif
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="relative flex-1 overflow-y-auto py-6 custom-scrollbar">
+
+        <!-- MENU -->
+        <div class="px-5 mb-3">
+
+            <p class="text-[11px] uppercase tracking-[0.2em] text-slate-500 font-bold">
+                Ana Menü
+            </p>
+
+        </div>
+
+        <div class="space-y-2 px-3">
+
+            <!-- ITEM -->
+            <a href="{% url 'client_dashboard' %}"
+                class="group flex items-center gap-4 px-4 py-4 rounded-2xl text-slate-300 hover:text-white bg-white/[0.02] hover:bg-gradient-to-r hover:from-brand-primary/20 hover:to-cyan-500/10 border border-transparent hover:border-brand-primary/20 transition-all duration-300">
+
+                <div
+                    class="w-12 h-12 rounded-xl bg-slate-900/80 border border-white/5 flex items-center justify-center text-brand-accent group-hover:scale-110 transition">
+
+                    <i class="fa-solid fa-chart-pie"></i>
+
+                </div>
+
+                <div class="flex-1">
+                    <p class="font-semibold">Kontrol Paneli</p>
+                    <p class="text-xs text-slate-500">Sistem özetleri</p>
+                </div>
+
+            </a>
+
+            <!-- ITEM -->
+            <a href="{% url 'project_room' %}"
+                class="group flex items-center gap-4 px-4 py-4 rounded-2xl text-slate-300 hover:text-white bg-white/[0.02] hover:bg-gradient-to-r hover:from-brand-primary/20 hover:to-cyan-500/10 border border-transparent hover:border-brand-primary/20 transition-all duration-300">
+
+                <div
+                    class="w-12 h-12 rounded-xl bg-slate-900/80 border border-white/5 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                </div>
+
+                <div class="flex-1">
+                    <p class="font-semibold">Projelerim</p>
+                    <p class="text-xs text-slate-500">Aktif geliştirmeler</p>
+                </div>
+
+            </a>
+
+            <!-- ITEM -->
+            <a href="{% url 'billing' %}"
+                class="group flex items-center gap-4 px-4 py-4 rounded-2xl text-slate-300 hover:text-white bg-white/[0.02] hover:bg-gradient-to-r hover:from-brand-primary/20 hover:to-cyan-500/10 border border-transparent hover:border-brand-primary/20 transition-all duration-300">
+
+                <div
+                    class="w-12 h-12 rounded-xl bg-slate-900/80 border border-white/5 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition">
+
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                </div>
+
+                <div class="flex-1">
+                    <p class="font-semibold">Faturalar</p>
+                    <p class="text-xs text-slate-500">Ödeme geçmişi</p>
+                </div>
+
+            </a>
+
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="px-5 mt-10 mb-3">
+
+            <p class="text-[11px] uppercase tracking-[0.2em] text-slate-500 font-bold">
+                İşlemler
+            </p>
+
+        </div>
+
+        <div class="space-y-2 px-3">
+
+            <!-- ORDER -->
+            <a href="{% url 'order_form' %}"
+                class="group flex items-center gap-4 px-4 py-4 rounded-2xl text-white bg-gradient-to-r from-brand-primary to-indigo-700 shadow-xl shadow-indigo-500/20 hover:scale-[1.02] transition-all duration-300">
+
+                <div
+                    class="w-12 h-12 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center">
+
+                    <i class="fa-solid fa-cart-plus"></i>
+
+                </div>
+
+                <div class="flex-1">
+                    <p class="font-bold">Yeni Sipariş</p>
+                    <p class="text-xs text-indigo-200">Proje oluştur</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+            <!-- SUPPORT -->
+            <a href="{% url 'ticket' %}"
+                class="group flex items-center gap-4 px-4 py-4 rounded-2xl text-slate-300 hover:text-white bg-white/[0.02] hover:bg-gradient-to-r hover:from-emerald-500/10 hover:to-cyan-500/10 border border-transparent hover:border-emerald-500/20 transition-all duration-300">
+
+                <div
+                    class="w-12 h-12 rounded-xl bg-slate-900/80 border border-white/5 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <div class="flex-1">
+                    <p class="font-semibold">Destek Merkezi</p>
+                    <p class="text-xs text-slate-500">Canlı ticket sistemi</p>
+                </div>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- FOOTER -->
+    <div class="relative p-5 border-t border-white/5">
+
+        <div
+            class="flex items-center justify-between rounded-2xl bg-white/[0.03] border border-white/5 p-4">
+
+            <div class="flex items-center gap-3">
+
+                <div
+                    class="w-11 h-11 rounded-xl bg-gradient-to-br from-red-500/20 to-orange-500/20 border border-red-500/10 flex items-center justify-center text-red-400">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                </div>
+
+                <div>
+                    <p class="text-sm font-semibold text-white">
+                        Çıkış Yap
+                    </p>
+
+                    <p class="text-xs text-slate-500">
+                        Oturumu sonlandır
+                    </p>
+                </div>
+
+            </div>
+
+            <a href="#"
+                class="w-10 h-10 rounded-xl bg-white/5 hover:bg-red-500/10 border border-white/5 hover:border-red-500/20 flex items-center justify-center text-slate-400 hover:text-red-400 transition">
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- MOBILE SCRIPT -->
+<script>
+    const sidebar = document.getElementById('sidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const closeSidebar = document.getElementById('closeSidebar');
+
+    function openSidebar() {
+        sidebar.classList.remove('-translate-x-full');
+        sidebarOverlay.classList.remove('hidden');
+    }
+
+    function closeSidebarMenu() {
+        sidebar.classList.add('-translate-x-full');
+        sidebarOverlay.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', openSidebar);
+    closeSidebar.addEventListener('click', closeSidebarMenu);
+    sidebarOverlay.addEventListener('click', closeSidebarMenu);
+</script>
+
+<!-- CUSTOM SCROLLBAR -->
+<style>
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgba(255,255,255,0.08);
+        border-radius: 999px;
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgba(255,255,255,0.18);
+    }
+</style>
